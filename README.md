@@ -87,7 +87,7 @@ A browser-based implementation of the classic 2048 puzzle game. Players combine 
 - Game-over detection
 - Responsive user interface
 
-🔗 **[Live Demo](https://pukarst.github.io/2048_game/)**  
+🔗 **[Play Now](https://pukarst.github.io/2048_game/)**  
 💻 **[GitHub Repository](https://github.com/Pukarst/2048_game)**
 
 **Tech:** `HTML` `CSS` `JavaScript`
