@@ -1,10 +1,11 @@
+
 # Hi 👋, I'm Pukar Bade
 
-### Software Developer | Python • Django • HTMX • React Native
+### Junior Software Developer | Python • Django • HTMX • React Native
 
-I'm a Computer Engineering graduate and Software Development Trainee at **Nepal Can Code**, focused on building practical and user-focused web and mobile applications.
+I'm a Computer Engineering graduate and Junior Software Developer at **Nepal Can Code**, focused on building practical and user-focused web and mobile applications.
 
-I enjoy working with **Python and Django** for backend development and building responsive interfaces with **HTMX, Bootstrap, and JavaScript**. I'm also exploring **React Native with Expo** for mobile application development.
+I work primarily with **Python and Django** for backend development, alongside **HTMX, Bootstrap, JavaScript, and REST APIs**. I'm also exploring **React Native with Expo** to expand my mobile application development skills.
 
 🌐 **Portfolio:** [pukarbade.com.np](https://pukarbade.com.np)  
 💼 **LinkedIn:** [linkedin.com/in/pukar-bade](https://www.linkedin.com/in/pukar-bade)  
@@ -16,12 +17,12 @@ I enjoy working with **Python and Django** for backend development and building 
 ## 👨‍💻 About Me
 
 - 🎓 Computer Engineering Graduate
-- 💼 Software Development Trainee at Nepal Can Code
+- 💼 Junior Software Developer at Nepal Can Code
 - 🐍 Backend development with Python & Django
 - ⚡ Web development with Django, HTMX & Bootstrap
+- 🔌 Experience working with REST APIs and API integration
 - 📱 Exploring React Native & Expo
-- 🔌 Working with REST APIs and API integration
-- 🌱 Building practical real-world applications
+- 🚀 Interested in building practical web and mobile applications
 
 ---
 
@@ -31,16 +32,16 @@ I enjoy working with **Python and Django** for backend development and building 
 `Python` `JavaScript` `HTML` `CSS`
 
 ### Frameworks & Libraries
-`Django` `HTMX` `Bootstrap` `React Native`
+`Django` `HTMX` `Bootstrap` `React Native` `Expo`
 
-### Tools
-`Git` `GitHub` `VS Code` `Postman` `SQLite`
+### Database & Tools
+`SQLite` `Git` `GitHub` `VS Code` `Postman`
 
 ### Currently Exploring
-- React Native & Expo
-- REST API development & integration
-- Mobile UI development
 - Advanced Django development
+- REST API development and integration
+- React Native & Expo
+- Mobile UI development
 
 ---
 
@@ -48,10 +49,10 @@ I enjoy working with **Python and Django** for backend development and building 
 
 ### 🌐 Personal Portfolio
 
-A responsive developer portfolio showcasing my skills, projects, and experience.
+A responsive personal portfolio showcasing my skills, experience, projects, and professional journey.
 
 🔗 **[Live Portfolio](https://pukarbade.com.np)**  
-💻 **[Repository](https://github.com/Pukarst/my-portfolio)**
+💻 **[GitHub Repository](https://github.com/Pukarst/my-portfolio)**
 
 **Tech:** `HTML` `CSS` `JavaScript` `GitHub Pages` `Cloudflare`
 
@@ -59,41 +60,47 @@ A responsive developer portfolio showcasing my skills, projects, and experience.
 
 ### 📝 Online Quiz Management System
 
-A Django-based quiz management platform with role-based access for:
-
-- 👨‍💼 Admin
-- 👨‍🏫 Teacher
-- 👨‍🎓 Student
+A Django-based quiz management platform with role-based access for Admin, Teachers, and Students.
 
 **Features:**
-
-- User authentication & role management
+- User authentication and role management
 - Quiz and question management
-- Automatic scoring
-- Quiz attempts & history
+- Automatic scoring and evaluation
+- Quiz attempts and history
 - Leaderboard
 - Performance reports
-- Separate dashboards
+- Separate dashboards for different user roles
 
 **Tech:** `Python` `Django` `Bootstrap` `SQLite`
 
 ---
 
-### 📚 Library Management System
+### 🎮 2048 Game
 
-A Python-based console application for managing books and users.
+A browser-based implementation of the classic 2048 puzzle game. Players combine numbered tiles to reach the 2048 tile.
 
-**Tech:** `Python` `OOP` `File Handling`
+**Features:**
+- Interactive 4×4 game board
+- Keyboard controls using arrow keys
+- Tile merging and score tracking
+- Random tile generation
+- Game-over detection
+- Responsive user interface
+
+🔗 **[Live Demo](https://pukarst.github.io/2048_game/)**  
+💻 **[GitHub Repository](https://github.com/Pukarst/2048_game)**
+
+**Tech:** `HTML` `CSS` `JavaScript`
 
 ---
 
 ## 🎯 What I'm Working On
 
 - 🔨 Building real-world web applications with Django
+- 🔌 Developing and integrating REST APIs
 - 📱 Exploring mobile development with React Native & Expo
-- 🔌 Building and integrating REST APIs
 - 🎨 Improving responsive UI/UX for web and mobile
-- 📚 Strengthening my software development skills
+- 📚 Strengthening my software engineering skills
 
 ---
 
